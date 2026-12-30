@@ -1,0 +1,4 @@
+{"accion":"probar","tarea":"basica"}
+{"accion":"probar","pasos":["minusculas","guiones"]}
+{"accion":"probar","tarea":"normalizar"}
+{"accion":"probar","pasos":["compactar","minusculas","guiones"]}

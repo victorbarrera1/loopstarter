@@ -1,0 +1,5 @@
+{
+  "orquestador": {"adaptador":"json","tokens":20,"micro_usd_por_token":3},
+  "worker": {"adaptador":"json","tokens":80,"micro_usd_por_token":1},
+  "limites": {"vueltas":3,"tokens":300,"micro_usd":420}
+}
